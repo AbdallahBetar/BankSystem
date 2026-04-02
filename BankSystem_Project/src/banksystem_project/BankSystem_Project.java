@@ -11,6 +11,7 @@ public class BankSystem_Project {
 
         // سحب 200
         account.withdraw(200);
+        account.withdraw(300);
 
         // طباعة الرصيد النهائي - أضفنا الفاصلة المنقوطة في نهاية السطر
         System.out.println("Current Balance: " + account.getBalance()); 
